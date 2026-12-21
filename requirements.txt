@@ -1,4 +1,4 @@
 Django==5.2.18
-mysqlclient==2.3.0
+PyMySQL==1.1.1
 Pillow==11.2.1
 djangorestframework==3.18.3
