@@ -1,0 +1,95 @@
+
+/* REGISTRATION CONTAINER */
+
+.register-container {
+    width: 100%;
+    max-width: 420px;
+    margin: 30px auto;
+}
+
+/* HEADING */
+
+.register-container h2 {
+    text-align: center;
+    color: #243b55;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* REGISTRATION FORM CARD */
+
+.register-container form {
+    width: 100%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* LABELS */
+
+.register-container label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 7px;
+    color: #333;
+}
+
+/* INPUT FIELDS */
+
+.register-container input:not([type="hidden"]),
+.register-container textarea {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+}
+
+.register-container input:focus,
+.register-container textarea:focus {
+    border-color: #243b55;
+}
+
+.register-container textarea {
+    min-height: 70px;
+    resize: vertical;
+}
+
+/* REGISTER BUTTON */
+
+.register-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background-color: #218838;
+}
+
+/* LOGIN LINK */
+
+.register-container p {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.register-container a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.register-container a:hover {
+    text-decoration: underline;
+}

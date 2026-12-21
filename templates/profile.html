@@ -1,0 +1,79 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/profile.css' %}">
+{% endblock %}
+
+{% block main %}
+
+<div class="profile-container">
+
+    <h2>My Student Profile</h2>
+
+    <div class="profile-card">
+
+        <div class="profile-header">
+            <h3>{{ student.name }}</h3>
+            <p>Student ID: {{ student.student_id }}</p>
+        </div>
+
+        <div class="profile-details">
+
+            <div class="detail">
+                <strong>Student Name</strong>
+                <span>{{ student.name }}</span>
+            </div>
+
+            <div class="detail">
+                <strong>Email</strong>
+                <span>{{ student.email }}</span>
+            </div>
+
+            <div class="detail">
+                <strong>Phone Number</strong>
+                <span>{{ student.phoneno }}</span>
+            </div>
+
+            <div class="detail">
+                <strong>Age</strong>
+                <span>{{ student.age }}</span>
+            </div>
+
+            <div class="detail">
+                <strong>Gender</strong>
+                <span>{{ student.gender|default:"Not provided" }}</span>
+            </div>
+
+            <div class="detail">
+                <strong>Course</strong>
+                <span>{{ student.course }}</span>
+            </div>
+
+            <div class="detail">
+                <strong>Date of Birth</strong>
+                <span>{{ student.dob|default:"Not provided" }}</span>
+            </div>
+
+            <div class="detail">
+                <strong>Admission Date</strong>
+                <span>{{ student.admssion_date }}</span>
+            </div>
+
+            <div class="detail">
+                <strong>Address</strong>
+                <span>{{ student.adress }}</span>
+            </div>
+
+        </div>
+
+        <a href="{% url 'dashboard' %}" class="back-btn">
+            Back to Dashboard
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

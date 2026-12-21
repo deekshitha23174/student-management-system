@@ -1,0 +1,105 @@
+
+/* LOGIN CONTAINER */
+
+.login-container {
+    width: 100% !important;
+    max-width: 420px !important;
+    margin: 40px auto !important;
+
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row !important;
+    gap: 0 !important;
+}
+
+/* HEADING */
+
+.login-container h2 {
+    display: block !important;
+    grid-column: 1 !important;
+    width: 100% !important;
+
+    text-align: center !important;
+    color: #243b55;
+    font-size: 26px;
+    margin: 0 0 20px 0 !important;
+}
+
+/* LOGIN FORM */
+
+.login-container form {
+    display: flex !important;
+    flex-direction: column !important;
+
+    grid-column: 1 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 30px !important;
+
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* LABEL */
+
+.login-container form label {
+    display: block !important;
+    width: 100%;
+    margin-bottom: 7px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* INPUT */
+
+.login-container form input {
+    display: block !important;
+    width: 100% !important;
+    padding: 11px;
+    margin: 0 0 18px 0 !important;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* BUTTON */
+
+.login-container form button {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px;
+
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* REGISTER LINK */
+
+.login-container > p {
+    display: block !important;
+    grid-column: 1 !important;
+    width: 100% !important;
+
+    text-align: center !important;
+    margin: 18px 0 0 0 !important;
+    font-size: 14px;
+}
+
+.login-container a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+    .login-container {
+        max-width: 100% !important;
+        padding: 0 10px;
+    }
+}

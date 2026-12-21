@@ -1,0 +1,50 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/courses.css' %}">
+{% endblock %}
+
+{% block main %}
+
+<div class="courses-container">
+
+    <h2>My Courses</h2>
+
+    <p>Welcome, {{ student.name }}!</p>
+
+    <div class="course-card">
+
+        <h3>{{ student.course }}</h3>
+
+        <h4>Course Topics</h4>
+
+        <p>Complete the following topics:</p>
+
+        <div class="topic-list">
+
+            {% for topic in topics %}
+
+            <label class="topic-item">
+                <input type="checkbox" name="topics">
+                <span>{{ topic }}</span>
+            </label>
+
+            {% empty %}
+
+            <p>No syllabus available for this course yet.</p>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+    <a href="{% url 'dashboard' %}" class="back-btn">
+        Back to Dashboard
+    </a>
+
+</div>
+
+{% endblock %}
